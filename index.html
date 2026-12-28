@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Low vs High vs Max: 4 football games made by Claude</title>
+<meta name="description" content="One prompt, three effort levels and one upgraded winner. Play all four football games free in your browser.">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:Montserrat,"Segoe UI",Arial,sans-serif;color:#16161c;background:#eef6ec;line-height:1.5}
+main{max-width:1120px;margin:0 auto;padding:32px 20px 48px}
+header{display:flex;align-items:center;gap:28px;margin-bottom:28px}
+header img{height:170px;width:auto;flex:none}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.08;font-weight:900;text-wrap:balance}
+header p{font-size:18px;margin-top:12px;max-width:58ch}
+.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.game{display:block;background:#fff;border:5px solid var(--c);border-radius:18px;overflow:hidden;color:inherit;text-decoration:none}
+.game:hover .play,.game:focus-visible .play{background:#16161c}
+.game:focus-visible{outline:4px solid #16161c;outline-offset:3px}
+.game img{display:block;width:100%;height:auto}
+.body{padding:16px 18px 18px}
+h2{font-size:26px;font-weight:900;color:var(--c)}
+.body p{margin:4px 0 14px}
+.play{display:inline-block;background:var(--c);color:#fff;font-weight:800;border-radius:10px;padding:9px 18px}
+section{margin-top:34px;background:#fff;border-radius:18px;padding:22px 24px}
+section h2{color:#16161c;font-size:22px;margin-bottom:8px}
+li{margin:4px 0}
+footer{margin-top:26px;font-size:14px;color:#4b4f58}
+a{color:#1d56c9}
+@media(max-width:700px){.games{grid-template-columns:1fr}header{gap:16px}header img{height:110px}header p{font-size:16px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<img src="img/bubble.png" alt="Bubble, the host of Prompt Bubble, waving">
+<div>
+<h1>One prompt. Low, High and Max effort.</h1>
+<p>Claude Opus 5.6 made a football game three times. Then the winner got one more prompt. Play all four, free, in your browser.</p>
+</div>
+</header>
+<div class="games">
+<a class="game" href="low/" style="--c:#16803f"><img src="img/low.jpg" width="630" height="500" alt="Low effort game"><div class="body"><h2>Low effort</h2><p>Super Eleven 27. About 14 minutes of work, 1,222 lines of code.</p><span class="play">Play Low</span></div></a>
+<a class="game" href="high/" style="--c:#2a62d8"><img src="img/high.jpg" width="630" height="500" alt="High effort game"><div class="body"><h2>High effort</h2><p>Touchline 27. 30 minutes of work, 1,368 lines of code.</p><span class="play">Play High</span></div></a>
+<a class="game" href="max/" style="--c:#7a3bd0"><img src="img/max.jpg" width="630" height="500" alt="Max effort game"><div class="body"><h2>Max effort</h2><p>Touchline 27. About 2.5 hours of work, 2,437 lines of code.</p><span class="play">Play Max</span></div></a>
+<a class="game" href="final/" style="--c:#c9202f"><img src="img/final.jpg" width="630" height="500" alt="Final version"><div class="body"><h2>Final version</h2><p>The Max game after one more prompt and more than 3 extra hours. 3,042 lines of code.</p><span class="play">Play the final version</span></div></a>
+</div>
+<section>
+<h2>Before you play</h2>
+<ul>
+<li>You need a computer with a keyboard. The controls are on each start screen.</li>
+<li>If the final version runs slowly, lower Graphics on its start screen.</li>
+<li>If a game does not react to the keys, click on it once.</li>
+</ul>
+</section>
+<footer>
+<p>Made by Claude Opus 5.6 in Claude Code for the YouTube channel <a href="https://www.youtube.com/@PromptBubble">Prompt Bubble</a>. The game code is unedited. All teams and players are invented. A fan experiment, not affiliated with or endorsed by EA SPORTS or Anthropic.</p>
+</footer>
+</main>
+</body>
+</html>
